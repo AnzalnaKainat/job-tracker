@@ -9,6 +9,7 @@ import LoginPage from '../pages/LoginPage'
 import RegisterPage from '../pages/RegisterPage'
 import NotFoundPage from '../pages/NotFoundPage'
 import JobsPage from '../pages/JobsPage'
+import DashboardPage from '../pages/DashboardPage'
 
 const PlaceholderPage = ({ title }) => (
   <div className="p-8">
@@ -32,7 +33,7 @@ const App = () => {
           </ProtectedRoute>
         }
       >
-        <Route path={ROUTES.DASHBOARD} element={<PlaceholderPage title="Dashboard" />} />
+        <Route path={ROUTES.DASHBOARD} element={<DashboardPage />} />
         <Route path={ROUTES.JOBS} element={<JobsPage />} />
         <Route path={ROUTES.ANALYTICS} element={<PlaceholderPage title="Analytics" />} />
         <Route path={ROUTES.SETTINGS} element={<PlaceholderPage title="Settings" />} />
