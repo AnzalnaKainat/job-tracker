@@ -22,7 +22,7 @@ const RegisterForm = ({ onSubmit, isLoading }) => {
     <div>
       <Input
         label="Full Name"
-        placeholder="Alex Johnson"
+        placeholder="Anzalna Kainat"
         value={form.name}
         onChange={set('name')}
         error={errors.name}

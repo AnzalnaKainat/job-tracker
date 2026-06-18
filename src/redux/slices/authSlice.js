@@ -24,7 +24,7 @@ export const loginUser = createAsyncThunk('auth/login', async (credentials, { re
     // Demo-mode fallback when no backend is connected
     if (credentials.demo) {
       return {
-        user: { name: 'Alex Johnson', email: 'demo@jobflow.app', role: 'Job Seeker' },
+        user: { name: 'Anzalna Kainat', email: 'demo@jobflow.app', role: 'Job Seeker' },
         token: 'demo-token',
       }
     }
