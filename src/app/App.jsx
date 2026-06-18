@@ -10,13 +10,8 @@ import RegisterPage from '../pages/RegisterPage'
 import NotFoundPage from '../pages/NotFoundPage'
 import JobsPage from '../pages/JobsPage'
 import DashboardPage from '../pages/DashboardPage'
-
-const PlaceholderPage = ({ title }) => (
-  <div className="p-8">
-    <h1 className="text-2xl font-bold text-gray-900">{title}</h1>
-    <p className="text-gray-500 mt-2">Coming soon...</p>
-  </div>
-)
+import AnalyticsPage from '../pages/AnalyticsPage'
+import SettingsPage from '../pages/SettingsPage'
 
 const App = () => {
   return (
@@ -35,8 +30,8 @@ const App = () => {
       >
         <Route path={ROUTES.DASHBOARD} element={<DashboardPage />} />
         <Route path={ROUTES.JOBS} element={<JobsPage />} />
-        <Route path={ROUTES.ANALYTICS} element={<PlaceholderPage title="Analytics" />} />
-        <Route path={ROUTES.SETTINGS} element={<PlaceholderPage title="Settings" />} />
+        <Route path={ROUTES.ANALYTICS} element={<AnalyticsPage />} />
+        <Route path={ROUTES.SETTINGS} element={<SettingsPage />} />
       </Route>
       <Route path="*" element={<NotFoundPage />} />
     </Routes>
